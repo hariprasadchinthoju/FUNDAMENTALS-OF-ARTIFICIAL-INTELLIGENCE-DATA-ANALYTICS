@@ -1,0 +1,87 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav Sharma",
+        "scores": {
+            "math": 88,
+            "science": 92,
+            "ai_basics": 95
+        },
+        "total": 275,
+        "average": 91.67,
+        "grade": "A+",
+        "contact_info": {
+            "email": "Sincere@april.biz",
+            "city": "Gwenborough",
+            "organization": "Romaguera-Crona"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Priya Reddy",
+        "scores": {
+            "math": 76,
+            "science": 81,
+            "ai_basics": 79
+        },
+        "total": 236,
+        "average": 78.67,
+        "grade": "B",
+        "contact_info": {
+            "email": "Shanna@melissa.tv",
+            "city": "Wisokyburgh",
+            "organization": "Deckow-Crist"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Rohan Verma",
+        "scores": {
+            "math": 91,
+            "science": 89,
+            "ai_basics": 94
+        },
+        "total": 274,
+        "average": 91.33,
+        "grade": "A+",
+        "contact_info": {
+            "email": "Nathan@yesenia.net",
+            "city": "McKenziehaven",
+            "organization": "Romaguera-Jacobson"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Sneha Patel",
+        "scores": {
+            "math": 64,
+            "science": 70,
+            "ai_basics": 68
+        },
+        "total": 202,
+        "average": 67.33,
+        "grade": "C",
+        "contact_info": {
+            "email": "Julianne.OConner@kory.org",
+            "city": "South Elvis",
+            "organization": "Robel-Corkery"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Karthik Rao",
+        "scores": {
+            "math": 52,
+            "science": 58,
+            "ai_basics": 55
+        },
+        "total": 165,
+        "average": 55.0,
+        "grade": "D",
+        "contact_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "city": "Roscoeview",
+            "organization": "Keebler LLC"
+        }
+    }
+]
